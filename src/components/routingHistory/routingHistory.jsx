@@ -29,15 +29,6 @@ function JobSearch() {
     setSearchParams(params);
   };
 
-  // Fetch jobs whenever URL search criteria changes
-  useEffect(() => {
-    const params = new URLSearchParams(searchParams);
-
-    fetch(`/api/jobs?${params.toString()}`)
-      .then(res => res.json())
-      .then(data => setJobs(data));
-  }, [searchParams]);
-
   return (
     <div style={{display: 'flex', placeSelf: 'center'}}>
       <input
