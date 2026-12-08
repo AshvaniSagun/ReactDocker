@@ -19,7 +19,7 @@ import ToggleUsingRef from './components/toggleUsingRef/toggleUsingRef.jsx';
 import TreeComponent from './components/treeLikeStructure/TreeComponent.jsx';
 import Storage from './components/customHookStorage/storage.jsx';
 import ReactPortals from './components/reactPortals/reactPortals.jsx';
-import JobSearch from './components/routingHistory/routingHistory.jsx';
+import JobSearch from './components/urlStatePersistence/urlStatePersistence.jsx';
 
 function App() {
   const { theme, toggleTheme } = useTheme();

@@ -1,6 +1,4 @@
-
-import React, { useEffect, useState } from "react";
-import { useSearchParams, useNavigate } from "react-router-dom";
+import { useSearchParams } from "react-router-dom";
 
 function JobSearch() {
   const [searchParams, setSearchParams] = useSearchParams();
