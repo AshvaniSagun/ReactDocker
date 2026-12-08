@@ -20,6 +20,7 @@ import TreeComponent from './components/treeLikeStructure/TreeComponent.jsx';
 import Storage from './components/customHookStorage/storage.jsx';
 import ReactPortals from './components/reactPortals/reactPortals.jsx';
 import JobSearch from './components/urlStatePersistence/urlStatePersistence.jsx';
+import HistoryManager from './components/customHistoryManager/customHistoryManager.jsx';
 
 function App() {
   const { theme, toggleTheme } = useTheme();
@@ -39,18 +40,40 @@ function App() {
     { name: "TreeComponent", component: <TreeComponent /> },
     { name: "Storage", component: <Storage />},
     { name : "ReactPortals", component: <ReactPortals/>},
-    { name : "RoutingHistory", component: <JobSearch/>},
+  ];
+
+    const conceptComponents2 = [
+    { name : "URL State Persistence", component: <JobSearch/>},
+    { name : "Custom History Manager", component: <HistoryManager/>},
   ];
 
   const items = [
     {
-      label: 'Coding topics',
+      label: 'Coding Excersise 1',
       icon: 'pi pi-code',
       items: [
         [
           {
             label: 'Components',
             items: conceptComponents.map((item) => ({
+              label: item.name,
+              command: () => {
+                setActiveComponent(item.component);
+                setActiveName(item.name);
+              },
+            })),
+          },
+        ],
+      ],
+    },
+     {
+      label: 'Coding Excersise 2',
+      icon: 'pi pi-code',
+      items: [
+        [
+          {
+            label: 'Components',
+            items: conceptComponents2.map((item) => ({
               label: item.name,
               command: () => {
                 setActiveComponent(item.component);

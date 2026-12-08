@@ -13,7 +13,7 @@ function JobSearch() {
 
     params.set("q", value);
     params.set("page", "0");
-
+  //in React Router, by default setSearchParams performs a navigation that creates a new browser history entry (equivalent to pushState).
     setSearchParams(params);
   };
 
