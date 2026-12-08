@@ -19,6 +19,7 @@ import ToggleUsingRef from './components/toggleUsingRef/toggleUsingRef.jsx';
 import TreeComponent from './components/treeLikeStructure/TreeComponent.jsx';
 import Storage from './components/customHookStorage/storage.jsx';
 import ReactPortals from './components/reactPortals/reactPortals.jsx';
+import JobSearch from './components/routingHistory/routingHistory.jsx';
 
 function App() {
   const { theme, toggleTheme } = useTheme();
@@ -37,7 +38,8 @@ function App() {
     { name: "ToggleUsingRef", component: <ToggleUsingRef /> },
     { name: "TreeComponent", component: <TreeComponent /> },
     { name: "Storage", component: <Storage />},
-    { name : "ReactPortals", component: <ReactPortals/>}
+    { name : "ReactPortals", component: <ReactPortals/>},
+    { name : "RoutingHistory", component: <JobSearch/>},
   ];
 
   const items = [
