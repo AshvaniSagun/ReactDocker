@@ -7,6 +7,7 @@ function useStorageHook () {
   const takeInput = (e) => {
     setInput(e.target.value)
   }
+  
   const SaveToLocalStorage = () => {
     localStorage.setItem('Key', input)
   }
