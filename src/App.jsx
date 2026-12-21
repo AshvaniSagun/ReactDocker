@@ -21,7 +21,7 @@ const conceptComponents = [
   { name: 'ReactPortals', path: '/react-portals', component: lazy(() => import('./components/reactPortals/reactPortals.jsx')), group: 1 },
   { name: 'URL State Persistence', path: '/url-state-persistence', component: lazy(() => import('./components/urlStatePersistence/urlStatePersistence.jsx')), group: 2 },
   { name: 'Custom History Manager', path: '/custom-history-manager', component: lazy(() => import('./components/customHistoryManager/customHistoryManager.jsx')), group: 2 },
-  { name: 'Practice', path: '/practice', component: lazy(() => import('./components/practice/practice.jsx')) },
+  { name: 'Practice', path: '/practiceParent', component: lazy(() => import('./components/practice/practiceParent.jsx')) },
 ]
 
 function App() {
@@ -50,7 +50,7 @@ function App() {
     {
       label: 'Practice Playground',
       icon: 'pi pi-spin pi-cog',
-      command: () => navigate('/practice'),
+      command: () => navigate('/practiceParent'),
     },
     {
       label: 'New in React 19',
