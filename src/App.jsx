@@ -22,6 +22,7 @@ const conceptComponents = [
   { name: 'URL State Persistence', path: '/url-state-persistence', component: lazy(() => import('./components/urlStatePersistence/urlStatePersistence.jsx')), group: 2 },
   { name: 'Custom History Manager', path: '/custom-history-manager', component: lazy(() => import('./components/customHistoryManager/customHistoryManager.jsx')), group: 2 },
   { name: 'Practice', path: '/practiceParent', component: lazy(() => import('./components/practice/practiceParent.jsx')) },
+  { name: 'Memoization', path: '/parent', component: lazy(() => import('./components/memoization/parent.jsx')), group: 2}
 ]
 
 function App() {
