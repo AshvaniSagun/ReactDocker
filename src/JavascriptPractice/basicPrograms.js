@@ -58,3 +58,20 @@ function removeDuplicatesFromArray (arr) {
 }
 
 removeDuplicatesFromArray([1,2,3,2,4,5,6,4]);
+
+//Find Second Largest Number in Array
+
+function secondLargest (arr) {
+  let firstLargest = 0;
+  let secondLargest = 0;
+
+  for (let i= 0; i<arr.length; i++) {
+    if(arr[i] > firstLargest) {
+        secondLargest = firstLargest;
+        firstLargest = arr[i];
+    }
+  }
+  console.log(secondLargest)
+}
+
+secondLargest([1,2,3,6,8,9,10])
