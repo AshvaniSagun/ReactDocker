@@ -24,3 +24,37 @@ function isPalindrome(str) {
     }
 }
 isPalindrome("madam")
+
+
+//Remove Duplicates in Array using set
+
+function removeDuplicates (arr) {
+
+  const abc = new Set([...arr]);
+  console.log(abc)
+
+}
+
+removeDuplicates([1,2,3,2,4,5,6,4]);
+
+//Remove Duplicates from Array using complete Program
+
+function removeDuplicatesFromArray (arr) {
+
+    let emptyArray = [];
+    let duplicateArray = [];
+
+    for (let i=0; i<arr.length; i++) {
+
+        if(!emptyArray.includes(arr[i])) {
+            emptyArray.push(arr[i]);
+        } else {
+           duplicateArray.push(arr[i])
+        }
+
+    }
+    console.log(duplicateArray)
+     console.log(emptyArray)
+}
+
+removeDuplicatesFromArray([1,2,3,2,4,5,6,4]);
